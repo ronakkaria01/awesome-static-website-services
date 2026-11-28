@@ -120,6 +120,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [Gitment](https://github.com/imsun/gitment) - Comment system based on GitHub Issues, which can be used in the frontend without any server-side implementation.
 - [giscus](https://github.com/laymonage/giscus) - A comments widget built on GitHub Discussions.
 - [utterances](https://github.com/utterance) - A lightweight comments widget built on GitHub issues. 
+- [Disfora](https://disfora.com/) - Hosted comments, star ratings and polls added with one script tag; free plan for one site, no ads, imports Disqus exports.
 
 ### Forms
 
